@@ -1,7 +1,8 @@
 # Hi there, I'm Anoop Raj! 👋
 
+
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=3000&pause=1000&color=39D353&center=true&vCenter=true&width=600&lines=Full+Stack+Developer;React+%26+Next.js+Specialist;MERN+Stack+Engineer; alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=3000&pause=1000&color=39D353&center=true&vCenter=true&width=650&lines=Forward+Deployed+Engineer;Full+Stack+Software+Engineer;Building+End-to-End+Solutions;Solving+Real-World+Problems;Engineering+Scalable+Systems" alt="Typing SVG" />
 </p>
 
 <p align="center">
