@@ -1,18 +1,5 @@
 # Hi there, I'm Anoop Raj! 👋
 
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=3000&pause=1000&color=39D353&center=true&vCenter=true&width=650&lines=Forward+Deployed+Engineer;Full+Stack+Software+Engineer;Building+End-to-End+Solutions;Solving+Real-World+Problems;Engineering+Scalable+Systems" alt="Typing SVG" />
-</p>
-
-<p align="center">
-  <a href="https://github.com/anoopraj-dev">
-    <img src="https://img.shields.io/github/followers/anoopraj-dev?label=Follow&style=social" alt="GitHub Followers" />
-  </a>
-</p>
-
----
-
 ### 💫 About Me
 
 I am a **Full Stack Software Engineer** specializing in the **MERN Stack** (MongoDB, Express, React, Node.js) and modern frontend tech. I focus on building scalable web applications, AI-integrated software, and highly responsive interactive interfaces.
